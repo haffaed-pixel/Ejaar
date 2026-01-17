@@ -5,6 +5,4 @@
 [[plugins]]
   package = "@netlify/plugin-nextjs"
 
-git add netlify.toml
-git commit -m "Add netlify.toml for Next.js deployment"
-git push
+
